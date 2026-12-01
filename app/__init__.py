@@ -17,7 +17,7 @@ def create_app() -> dash.Dash:
         __name__,
         external_stylesheets=[
             dbc.themes.BOOTSTRAP,
-            "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap",
+            "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&display=swap",
         ],
         suppress_callback_exceptions=True,
         assets_folder=str(_PROJECT_ROOT / "assets"),

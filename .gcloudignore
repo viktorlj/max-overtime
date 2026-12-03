@@ -1,0 +1,14 @@
+.gcloudignore
+.git
+.gitignore
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+*.md
+.python-version
+render.yaml
+.DS_Store
+._*
